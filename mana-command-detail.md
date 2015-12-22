@@ -1,0 +1,2 @@
+mana command detail
+===
