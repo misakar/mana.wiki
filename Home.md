@@ -6,10 +6,10 @@ mana is a startapp command help flask developer fast start and manage their proj
 
 ## mana command detail
 1. mana init <project_name>
-* doc: 
+    * doc: 
 2. mana sqlinit <project_name>
-* doc:
+    * doc:
 3. mana blueprint <blueprint_name>
-* doc:
+    * doc:
 
 ## flask with mana
