@@ -2,4 +2,10 @@
 the missing startapp command for flask...
 
 ## What is mana
-mana is a command line tool help flask developer fast start their project.
+
+    mana is a command line tool help flask developer fast start and manage their project.
+
+## mana command detail
+
+
+## flask with mana
