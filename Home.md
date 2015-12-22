@@ -5,8 +5,8 @@ the missing startapp command for flask...
 mana is a startapp command help flask developer fast start and manage their project.
 
 ## mana command detail
-1. mana init <project_name>
-2. mana sqlinit <project_name>
-3. mana blueprint <blueprint_name>
+* mana init <project_name>
+* mana sqlinit <project_name>
+* mana blueprint <blueprint_name>
 
 ## flask with mana
